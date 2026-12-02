@@ -102,6 +102,20 @@ arches:
     name: libxslt
     evr: 1.1.39-10.el10
     sourcerpm: libxslt-1.1.39-10.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/ostree-2026.7-2.el10.x86_64.rpm
+    repoid: appstream
+    size: 304967
+    checksum: sha256:dff36330827239d68092037d67a5fd30e1aefaf07ccb7f5ebdf67f6d807678f6
+    name: ostree
+    evr: 2026.7-2.el10
+    sourcerpm: ostree-2026.7-2.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/ostree-libs-2026.7-2.el10.x86_64.rpm
+    repoid: appstream
+    size: 514857
+    checksum: sha256:c571362b9a41a22af83776d95ceb85070afa3009f89fb31da0f99825e2f57bf0
+    name: ostree-libs
+    evr: 2026.7-2.el10
+    sourcerpm: ostree-2026.7-2.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/pixman-0.43.4-2.el10.x86_64.rpm
     repoid: appstream
     size: 293013
@@ -165,13 +179,13 @@ arches:
     name: cpio
     evr: 2.15-3.el10
     sourcerpm: cpio-2.15-3.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/cryptsetup-libs-2.8.6-2.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/cryptsetup-libs-2.8.8-1.el10.x86_64.rpm
     repoid: baseos
-    size: 594665
-    checksum: sha256:a82c9f962cdb0cd7c054e405723a9f56b7e05c4bdeb777da130ec463f641461c
+    size: 632695
+    checksum: sha256:fd818efde1610516dfa484714a34b39dce40429e86172fd8a5bbbe2148dc9ad0
     name: cryptsetup-libs
-    evr: 2.8.6-2.el10
-    sourcerpm: cryptsetup-2.8.6-2.el10.src.rpm
+    evr: 2.8.8-1.el10
+    sourcerpm: cryptsetup-2.8.8-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/cyrus-sasl-lib-2.1.28-27.el10.x86_64.rpm
     repoid: baseos
     size: 108494
@@ -480,20 +494,6 @@ arches:
     name: openssh-clients
     evr: 9.9p1-34.el10
     sourcerpm: openssh-9.9p1-34.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/ostree-2026.4-1.el10.x86_64.rpm
-    repoid: baseos
-    size: 303045
-    checksum: sha256:67a585e8878729d76f6aa37bb8dce63dcbb410431d8649d7d37a2d249ede3385
-    name: ostree
-    evr: 2026.4-1.el10
-    sourcerpm: ostree-2026.4-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/ostree-libs-2026.4-1.el10.x86_64.rpm
-    repoid: baseos
-    size: 512797
-    checksum: sha256:8cc6a4c8a8c5bc26e6ffd5845777478c194ed6149a50d1b30b60a32089e42c00
-    name: ostree-libs
-    evr: 2026.4-1.el10
-    sourcerpm: ostree-2026.4-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/procps-ng-4.0.4-13.el10.x86_64.rpm
     repoid: baseos
     size: 382847
@@ -578,13 +578,13 @@ arches:
     name: redhat-text-vf-fonts
     evr: 4.1.0-1.el10
     sourcerpm: redhat-fonts-4.1.0-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-29.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-30.el10.x86_64.rpm
     repoid: baseos
-    size: 18006
-    checksum: sha256:60217a7a419534005fef8f5db6c5023954ab3ca0e21db836b457c9d0f43284aa
+    size: 18314
+    checksum: sha256:b38a2f4f37ad6b1cc8dd3be05ecbe58ebdd0e446522f072e777ecf42806b1e80
     name: rpm-plugin-syslog
-    evr: 4.19.1.1-29.el10
-    sourcerpm: rpm-4.19.1.1-29.el10.src.rpm
+    evr: 4.19.1.1-30.el10
+    sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/subscription-manager-rhsm-certificates-20220623-6.el10.noarch.rpm
     repoid: baseos
     size: 21390
@@ -592,27 +592,27 @@ arches:
     name: subscription-manager-rhsm-certificates
     evr: 20220623-6.el10
     sourcerpm: subscription-manager-rhsm-certificates-20220623-6.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-35.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-37.el10.x86_64.rpm
     repoid: baseos
-    size: 6083032
-    checksum: sha256:1ccc2b40ec4a86f03098558438e67827e1f1630914094cf8a7e6e0098e9308e9
+    size: 6080746
+    checksum: sha256:ad323153105399b997b9aba9d54a4746833c1b9b146563ab325d3d3dccd748d9
     name: systemd
-    evr: 257-35.el10
-    sourcerpm: systemd-257-35.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-35.el10.x86_64.rpm
+    evr: 257-37.el10
+    sourcerpm: systemd-257-37.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-37.el10.x86_64.rpm
     repoid: baseos
-    size: 343419
-    checksum: sha256:d0e84e8620beba4146c946187d648ff22a4a393bb614de5fb3d993c520c05e44
+    size: 343698
+    checksum: sha256:522144415870fe4e328af319316a8b47532ad6e1f6a109170a8bbc2608faef92
     name: systemd-pam
-    evr: 257-35.el10
-    sourcerpm: systemd-257-35.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-udev-257-35.el10.x86_64.rpm
+    evr: 257-37.el10
+    sourcerpm: systemd-257-37.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-udev-257-37.el10.x86_64.rpm
     repoid: baseos
-    size: 2443363
-    checksum: sha256:e2f1cd9ca254c76b5d3b7da543dde89cba5cd73d0080b461051c495a6acc4305
+    size: 2441243
+    checksum: sha256:04c5ba6fad18cac567bbb03762040ef8a41a3bce636cdf3a2373bbee012c68f7
     name: systemd-udev
-    evr: 257-35.el10
-    sourcerpm: systemd-257-35.el10.src.rpm
+    evr: 257-37.el10
+    sourcerpm: systemd-257-37.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/tpm2-tools-5.7-6.el10.x86_64.rpm
     repoid: baseos
     size: 874821
@@ -1835,6 +1835,12 @@ arches:
     checksum: sha256:d340676aaef332a3c3f6fafc2fda4dd3d9e27ca30aba0eb9302544b31b9e7733
     name: libxslt
     evr: 1.1.39-10.el10
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/ostree-2026.7-2.el10.src.rpm
+    repoid: appstream-source
+    size: 2219471
+    checksum: sha256:02f4ad1553420b378a39404e8b790c18cec4dac9cbd908622c2c776b2653ac84
+    name: ostree
+    evr: 2026.7-2.el10
   - url: https://mirror.stream.centos.org/10-stream/AppStream/source/tree/Packages/pixman-0.43.4-2.el10.src.rpm
     repoid: appstream-source
     size: 661872
@@ -1883,12 +1889,12 @@ arches:
     checksum: sha256:96837feb58d4b2d416c342c0a8126b7da69f174ce3577a281d0e6660a8639c86
     name: cpio
     evr: 2.15-3.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/cryptsetup-2.8.6-2.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/cryptsetup-2.8.8-1.el10.src.rpm
     repoid: baseos-source
-    size: 11977389
-    checksum: sha256:e25c181cec3f5bddad5fe7ef720d31f28442e1ee69722eb9691fd4f10e49e491
+    size: 12006078
+    checksum: sha256:727f16add4a258bf26c7fadee1aa369ee9529a6f9a5c0c641e6b7ca15d329abe
     name: cryptsetup
-    evr: 2.8.6-2.el10
+    evr: 2.8.8-1.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/cyrus-sasl-2.1.28-27.el10.src.rpm
     repoid: baseos-source
     size: 3986456
@@ -2099,12 +2105,6 @@ arches:
     checksum: sha256:f97568dfaa464ba50c0207de0c2d6be9ac6239ec2f28ce0fdcc40899c9b4a499
     name: openssh
     evr: 9.9p1-34.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/ostree-2026.4-1.el10.src.rpm
-    repoid: baseos-source
-    size: 2198033
-    checksum: sha256:ac261a05b099b70d1c46bad132e50c127c1a1feca441febc9dbf4750acee5c15
-    name: ostree
-    evr: 2026.4-1.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/procps-ng-4.0.4-13.el10.src.rpm
     repoid: baseos-source
     size: 1453679
@@ -2165,12 +2165,12 @@ arches:
     checksum: sha256:60e3772d3a99350e2e015752ad428e53a8b6d1775a9fe07aebd3a05b9ab0f575
     name: redhat-fonts
     evr: 4.1.0-1.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-29.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-30.el10.src.rpm
     repoid: baseos-source
-    size: 6074695
-    checksum: sha256:23f7ede379296099af9424c00ecd573ec2ffb0ed000f4b27585dc3bae399005d
+    size: 6084095
+    checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
     name: rpm
-    evr: 4.19.1.1-29.el10
+    evr: 4.19.1.1-30.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/subscription-manager-1.30.16-1.el10.src.rpm
     repoid: baseos-source
     size: 2354688
@@ -2183,12 +2183,12 @@ arches:
     checksum: sha256:b0f3243a0e5161edaf5ff2b43da109f56f6fc78474015ef1c0a00c363511d8f7
     name: subscription-manager-rhsm-certificates
     evr: 20220623-6.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-35.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-37.el10.src.rpm
     repoid: baseos-source
-    size: 20785419
-    checksum: sha256:4d3b74c5ca1f1a0b21db334f004169f44e13d57b6e99123072c71b29339868cc
+    size: 20792463
+    checksum: sha256:598cb4dd8230edc315f1b1e9ad60905459db4565bd03596e5271be9cfa50ca11
     name: systemd
-    evr: 257-35.el10
+    evr: 257-37.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/tpm2-tools-5.7-6.el10.src.rpm
     repoid: baseos-source
     size: 1534805
