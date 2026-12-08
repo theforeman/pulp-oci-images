@@ -592,27 +592,27 @@ arches:
     name: subscription-manager-rhsm-certificates
     evr: 20220623-6.el10
     sourcerpm: subscription-manager-rhsm-certificates-20220623-6.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-37.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-41.el10.x86_64.rpm
     repoid: baseos
-    size: 6080746
-    checksum: sha256:ad323153105399b997b9aba9d54a4746833c1b9b146563ab325d3d3dccd748d9
+    size: 6085928
+    checksum: sha256:2ffc4635c9c1549139c969b85a558c3d1f6b2c9145e98bd511f413530ce3797b
     name: systemd
-    evr: 257-37.el10
-    sourcerpm: systemd-257-37.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-37.el10.x86_64.rpm
+    evr: 257-41.el10
+    sourcerpm: systemd-257-41.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-pam-257-41.el10.x86_64.rpm
     repoid: baseos
-    size: 343698
-    checksum: sha256:522144415870fe4e328af319316a8b47532ad6e1f6a109170a8bbc2608faef92
+    size: 344561
+    checksum: sha256:9b2894f806463d5eeb63c9c940bd16d770e95a2f6538a32f5a7dcb890b29fb37
     name: systemd-pam
-    evr: 257-37.el10
-    sourcerpm: systemd-257-37.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-udev-257-37.el10.x86_64.rpm
+    evr: 257-41.el10
+    sourcerpm: systemd-257-41.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-udev-257-41.el10.x86_64.rpm
     repoid: baseos
-    size: 2441243
-    checksum: sha256:04c5ba6fad18cac567bbb03762040ef8a41a3bce636cdf3a2373bbee012c68f7
+    size: 2446455
+    checksum: sha256:56823a165196328f3607c04a87e6f31c055f8fd9d4c0f72bde4f63c4cf7a6f77
     name: systemd-udev
-    evr: 257-37.el10
-    sourcerpm: systemd-257-37.el10.src.rpm
+    evr: 257-41.el10
+    sourcerpm: systemd-257-41.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/tpm2-tools-5.7-6.el10.x86_64.rpm
     repoid: baseos
     size: 874821
@@ -2183,12 +2183,12 @@ arches:
     checksum: sha256:b0f3243a0e5161edaf5ff2b43da109f56f6fc78474015ef1c0a00c363511d8f7
     name: subscription-manager-rhsm-certificates
     evr: 20220623-6.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-37.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/systemd-257-41.el10.src.rpm
     repoid: baseos-source
-    size: 20792463
-    checksum: sha256:598cb4dd8230edc315f1b1e9ad60905459db4565bd03596e5271be9cfa50ca11
+    size: 20819927
+    checksum: sha256:17ae2df4fc11abd0a30cec86e4878e258c86294c77079dda51ec32a8d8ff3388
     name: systemd
-    evr: 257-37.el10
+    evr: 257-41.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/tpm2-tools-5.7-6.el10.src.rpm
     repoid: baseos-source
     size: 1534805
