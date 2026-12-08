@@ -221,20 +221,20 @@ arches:
     name: default-fonts-core-sans
     evr: 4.1-3.el10
     sourcerpm: langpacks-4.1-3.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-1.02.217-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-1.02.218-1.el10.x86_64.rpm
     repoid: baseos
-    size: 152209
-    checksum: sha256:d68e4237966de76c62e141e93d1e643a92f2300b7241667a8cbd867db0ee2051
+    size: 153860
+    checksum: sha256:d74757c867678fd386db9c43b0f50572b450eef8a021fa4c28435a807ce01138
     name: device-mapper
-    evr: 10:1.02.217-1.el10
-    sourcerpm: lvm2-2.03.43-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-libs-1.02.217-1.el10.x86_64.rpm
+    evr: 10:1.02.218-1.el10
+    sourcerpm: lvm2-2.03.44-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/device-mapper-libs-1.02.218-1.el10.x86_64.rpm
     repoid: baseos
-    size: 201573
-    checksum: sha256:3ff5b8c7b4235d6e1dcad93e039b4705c59ec33b8955bc313bdff79e7cf2838e
+    size: 201982
+    checksum: sha256:c6a1b27355a8d1f4c2e036e37cd39213c36b9715f689ac7875489582a6f8b09c
     name: device-mapper-libs
-    evr: 10:1.02.217-1.el10
-    sourcerpm: lvm2-2.03.43-1.el10.src.rpm
+    evr: 10:1.02.218-1.el10
+    sourcerpm: lvm2-2.03.44-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/dracut-107-11.el10.x86_64.rpm
     repoid: baseos
     size: 491640
@@ -508,13 +508,13 @@ arches:
     name: python3-attrs
     evr: 23.2.0-7.el10
     sourcerpm: python-attrs-23.2.0-7.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/python3-cloud-what-1.30.16-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/python3-cloud-what-1.30.17-1.el10.x86_64.rpm
     repoid: baseos
-    size: 79488
-    checksum: sha256:1838030118c47f724071cce8a7f5a58a738e47eb1e4b5c455f5af875d322d2cb
+    size: 79031
+    checksum: sha256:60da65dedb7903091cad0d9cd79ef9a260eaaf49b2c7ef441b1078249ad1a701
     name: python3-cloud-what
-    evr: 1.30.16-1.el10
-    sourcerpm: subscription-manager-1.30.16-1.el10.src.rpm
+    evr: 1.30.17-1.el10
+    sourcerpm: subscription-manager-1.30.17-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/python3-distro-1.9.0-5.el10.noarch.rpm
     repoid: baseos
     size: 48911
@@ -564,13 +564,13 @@ arches:
     name: python3-setuptools
     evr: 69.0.3-12.el10
     sourcerpm: python-setuptools-69.0.3-12.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/python3-subscription-manager-rhsm-1.30.16-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/python3-subscription-manager-rhsm-1.30.17-1.el10.x86_64.rpm
     repoid: baseos
-    size: 196474
-    checksum: sha256:04d2552e316cd7b1442f11f366752f9ba891be929ac47bb8903c57949b4f55fa
+    size: 199793
+    checksum: sha256:52c4f03265c778672d74864ca6b1048009a708b351d64143f7fa97dd88072747
     name: python3-subscription-manager-rhsm
-    evr: 1.30.16-1.el10
-    sourcerpm: subscription-manager-1.30.16-1.el10.src.rpm
+    evr: 1.30.17-1.el10
+    sourcerpm: subscription-manager-1.30.17-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/redhat-text-vf-fonts-4.1.0-1.el10.noarch.rpm
     repoid: baseos
     size: 362745
@@ -2075,12 +2075,12 @@ arches:
     checksum: sha256:706aa6cc9541cbb55616c039a5ec37a2518821473960612485f407f3704f4c66
     name: libsolv
     evr: 0.7.33-7.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/lvm2-2.03.43-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/lvm2-2.03.44-1.el10.src.rpm
     repoid: baseos-source
-    size: 3513242
-    checksum: sha256:4bc770e1abc461618af7ee5657e0452b1ecf36e67f25a6cf70c66dc482081d04
+    size: 3634190
+    checksum: sha256:614495bd9d2fa3ed78bf96d8102aa541bd23db6f39bcaec2c0d2d5547fee00de
     name: lvm2
-    evr: 10:2.03.43-1.el10
+    evr: 10:2.03.44-1.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/mailcap-2.1.54-8.el10.src.rpm
     repoid: baseos-source
     size: 53670
@@ -2171,12 +2171,12 @@ arches:
     checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
     name: rpm
     evr: 4.19.1.1-30.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/subscription-manager-1.30.16-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/subscription-manager-1.30.17-1.el10.src.rpm
     repoid: baseos-source
-    size: 2354688
-    checksum: sha256:5544473c4a0184254a63066309e4745eba8bf39de9b04b9ef2789f04f357fc1a
+    size: 2424902
+    checksum: sha256:506bd92fb714ea8078d0608b1d2784600782b21730840f8ea2ec2bbf2d0a953c
     name: subscription-manager
-    evr: 1.30.16-1.el10
+    evr: 1.30.17-1.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/subscription-manager-rhsm-certificates-20220623-6.el10.src.rpm
     repoid: baseos-source
     size: 27723
