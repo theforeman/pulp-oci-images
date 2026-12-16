@@ -578,13 +578,13 @@ arches:
     name: redhat-text-vf-fonts
     evr: 4.1.0-1.el10
     sourcerpm: redhat-fonts-4.1.0-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-30.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-31.el10.x86_64.rpm
     repoid: baseos
-    size: 18314
-    checksum: sha256:b38a2f4f37ad6b1cc8dd3be05ecbe58ebdd0e446522f072e777ecf42806b1e80
+    size: 18417
+    checksum: sha256:9e6720928f592651e22542a0f1cedb5671f0b7784c494b217000defd473ed87d
     name: rpm-plugin-syslog
-    evr: 4.19.1.1-30.el10
-    sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
+    evr: 4.19.1.1-31.el10
+    sourcerpm: rpm-4.19.1.1-31.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/subscription-manager-rhsm-certificates-20220623-6.el10.noarch.rpm
     repoid: baseos
     size: 21390
@@ -2165,12 +2165,12 @@ arches:
     checksum: sha256:60e3772d3a99350e2e015752ad428e53a8b6d1775a9fe07aebd3a05b9ab0f575
     name: redhat-fonts
     evr: 4.1.0-1.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-30.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-31.el10.src.rpm
     repoid: baseos-source
-    size: 6084095
-    checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
+    size: 6085291
+    checksum: sha256:f3acebd1cfe1f3c18a7693ce39449a2d7c3f0435da7b6a31f89ddc12f3203ef5
     name: rpm
-    evr: 4.19.1.1-30.el10
+    evr: 4.19.1.1-31.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/subscription-manager-1.30.17-1.el10.src.rpm
     repoid: baseos-source
     size: 2424902
