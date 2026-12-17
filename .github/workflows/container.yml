@@ -2,11 +2,6 @@ name: Container build
 
 on:
   pull_request:
-    paths:
-      - 'images/pulp-development/**'
-      - 'images/pulp-source/**'
-      - '.gitmodules'
-      - '.github/workflows/container.yml'
   workflow_dispatch:
 
 permissions:
@@ -24,6 +19,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - container: pulpcore
+            project: pulp
           - container: pulp-development
             project: pulp-development
             pulpcore_version: "3.117.1"
