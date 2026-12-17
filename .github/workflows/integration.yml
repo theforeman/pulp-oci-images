@@ -9,9 +9,6 @@ on:
         required: false
         default: "3.4-stable"
   pull_request:
-    paths:
-      - 'images/pulp/**'
-      - '.github/workflows/integration.yml'
 
 permissions:
   contents: read
