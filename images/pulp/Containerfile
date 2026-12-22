@@ -1,4 +1,4 @@
-FROM quay.io/foreman/base@sha256:9c1fa667f1b0c31bf520a4b14569c9d3c5eaf4b83428a40dd9cf5381381109be
+FROM quay.io/foreman/base@sha256:c06ad3d3f488b8c7dcd441c69541956248a3d2eceb7ae9e308d21ede083fcb85
 
 LABEL org.opencontainers.image.title="Pulp" \
     org.opencontainers.image.description="Pulp is a platform for managing software package repositories." \
